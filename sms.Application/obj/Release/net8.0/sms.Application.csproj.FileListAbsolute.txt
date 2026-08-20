@@ -1,0 +1,15 @@
+C:\Users\Macbook Pro\source\repos\sms.Application\bin\Release\net8.0\sms.Application.deps.json
+C:\Users\Macbook Pro\source\repos\sms.Application\bin\Release\net8.0\sms.Application.dll
+C:\Users\Macbook Pro\source\repos\sms.Application\bin\Release\net8.0\sms.Application.pdb
+C:\Users\Macbook Pro\source\repos\sms.Application\bin\Release\net8.0\sms.Domain.dll
+C:\Users\Macbook Pro\source\repos\sms.Application\bin\Release\net8.0\sms.Domain.pdb
+C:\Users\Macbook Pro\source\repos\sms.Application\obj\Release\net8.0\sms.Application.csproj.AssemblyReference.cache
+C:\Users\Macbook Pro\source\repos\sms.Application\obj\Release\net8.0\sms.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Macbook Pro\source\repos\sms.Application\obj\Release\net8.0\sms.Application.AssemblyInfoInputs.cache
+C:\Users\Macbook Pro\source\repos\sms.Application\obj\Release\net8.0\sms.Application.AssemblyInfo.cs
+C:\Users\Macbook Pro\source\repos\sms.Application\obj\Release\net8.0\sms.Application.csproj.CoreCompileInputs.cache
+C:\Users\Macbook Pro\source\repos\sms.Application\obj\Release\net8.0\sms.Appl.907846AE.Up2Date
+C:\Users\Macbook Pro\source\repos\sms.Application\obj\Release\net8.0\sms.Application.dll
+C:\Users\Macbook Pro\source\repos\sms.Application\obj\Release\net8.0\refint\sms.Application.dll
+C:\Users\Macbook Pro\source\repos\sms.Application\obj\Release\net8.0\sms.Application.pdb
+C:\Users\Macbook Pro\source\repos\sms.Application\obj\Release\net8.0\ref\sms.Application.dll

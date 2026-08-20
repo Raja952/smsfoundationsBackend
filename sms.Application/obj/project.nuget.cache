@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "bb7AL6M9ddY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Macbook Pro\\source\\repos\\sms.Application\\sms.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Macbook Pro\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.5\\microsoft.extensions.dependencyinjection.abstractions.10.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}
