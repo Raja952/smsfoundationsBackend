@@ -1,0 +1,17 @@
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\bin\Release\net8.0\sms.Infratructure.deps.json
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\bin\Release\net8.0\sms.Infratructure.dll
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\bin\Release\net8.0\sms.Infratructure.pdb
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\bin\Release\net8.0\sms.Application.dll
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\bin\Release\net8.0\sms.Domain.dll
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\bin\Release\net8.0\sms.Application.pdb
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\bin\Release\net8.0\sms.Domain.pdb
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\obj\Release\net8.0\sms.Infratructure.csproj.AssemblyReference.cache
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\obj\Release\net8.0\sms.Infratructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\obj\Release\net8.0\sms.Infratructure.AssemblyInfoInputs.cache
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\obj\Release\net8.0\sms.Infratructure.AssemblyInfo.cs
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\obj\Release\net8.0\sms.Infratructure.csproj.CoreCompileInputs.cache
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\obj\Release\net8.0\sms.Infr.1DFD5F4D.Up2Date
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\obj\Release\net8.0\sms.Infratructure.dll
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\obj\Release\net8.0\refint\sms.Infratructure.dll
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\obj\Release\net8.0\sms.Infratructure.pdb
+C:\Users\Macbook Pro\source\repos\sms.Infratructure\obj\Release\net8.0\ref\sms.Infratructure.dll

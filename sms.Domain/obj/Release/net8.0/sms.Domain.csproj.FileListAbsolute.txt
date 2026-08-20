@@ -1,0 +1,11 @@
+C:\Users\Macbook Pro\source\repos\sms.Domain\bin\Release\net8.0\sms.Domain.deps.json
+C:\Users\Macbook Pro\source\repos\sms.Domain\bin\Release\net8.0\sms.Domain.dll
+C:\Users\Macbook Pro\source\repos\sms.Domain\bin\Release\net8.0\sms.Domain.pdb
+C:\Users\Macbook Pro\source\repos\sms.Domain\obj\Release\net8.0\sms.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Macbook Pro\source\repos\sms.Domain\obj\Release\net8.0\sms.Domain.AssemblyInfoInputs.cache
+C:\Users\Macbook Pro\source\repos\sms.Domain\obj\Release\net8.0\sms.Domain.AssemblyInfo.cs
+C:\Users\Macbook Pro\source\repos\sms.Domain\obj\Release\net8.0\sms.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Macbook Pro\source\repos\sms.Domain\obj\Release\net8.0\sms.Domain.dll
+C:\Users\Macbook Pro\source\repos\sms.Domain\obj\Release\net8.0\refint\sms.Domain.dll
+C:\Users\Macbook Pro\source\repos\sms.Domain\obj\Release\net8.0\sms.Domain.pdb
+C:\Users\Macbook Pro\source\repos\sms.Domain\obj\Release\net8.0\ref\sms.Domain.dll
